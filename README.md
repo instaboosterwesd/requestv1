@@ -1,4 +1,4 @@
-![anonseclogo](https://github.com/xPloits3c/AnonSecIta-DDoS/assets/153435050/4197fd01-7994-4e5d-bdb4-dd356703bb31)
+<img width="1408" height="768" alt="logo" src="https://github.com/user-attachments/assets/16afbae1-77fc-4d2a-815d-2357cfe6c765" />
 [![release v1.0 ](https://img.shields.io/badge/release-v1.0-green.svg?style=flat-square)](https://github.com/xPloits3c/AnonSecIta-DDoS/releases/)
 [![Github Stars](https://img.shields.io/github/stars/xPloits3c/AnonSecIta-DDoS.svg?style=social&label=Stars)](https://github.com/xPloits3c/AnonSecIta-DDoS/)
 [![Follow on Twitter](https://img.shields.io/twitter/follow/AnonSecIta.svg?style=social&label=AnonSecIta)](https://twitter.com/AnonSecIta/)
@@ -28,14 +28,15 @@
 - Further down the protocol stack, these tools use protocols such as UDP to send large volumes of traffic to a designated server, such as during a UDP flood event.
 - While often ineffective individually, these attacks typically take the form of DDoS attacks where the effect is enhanced by additional attacking machines.
 
-![anonsecitaddos l7l4](https://github.com/xPloits3c/AnonSecIta-DDoS/assets/153435050/f86b3e0e-f533-451c-adb0-484537d8c2d0)
-![dattackproxy](https://github.com/xPloits3c/AnonSecIta-DDoS/assets/153435050/085d6db6-1434-4f01-87de-069079c151ab)
+<img width="622" height="1007" alt="vor_logo2" src="https://github.com/user-attachments/assets/76c15979-486b-4d02-a9ef-25c14d317576" />
 
 # How to use
 
-- git clone https://github.com/xPloits3c/AnonSecIta-DDoS.git
-- cd AnonSecIta-DDoS
-- python3 anonsecita-ddos.py
+- git clone https://github.com/xPloits3c/vortex.git
+- cd vortex
+- python3 -m venv vortex_env
+- source vortex_env/bin/activate
+- python vortex.py
 
 # If u Like the project, leave a star on the repository!
 ![github_logo-602056228](https://github.com/xPloits3c/AnonSecIta-DDoS/assets/153435050/a39d6f76-88ff-4d55-ab63-e38a08e0d609)

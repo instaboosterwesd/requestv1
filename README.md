@@ -1,8 +1,4 @@
 <img width="1408" height="768" alt="logo" src="https://github.com/user-attachments/assets/16afbae1-77fc-4d2a-815d-2357cfe6c765" />
-[![release v1.0 ](https://img.shields.io/badge/release-v1.0-green.svg?style=flat-square)](https://github.com/xPloits3c/AnonSecIta-DDoS/releases/)
-[![Github Stars](https://img.shields.io/github/stars/xPloits3c/AnonSecIta-DDoS.svg?style=social&label=Stars)](https://github.com/xPloits3c/AnonSecIta-DDoS/)
-[![Follow on Twitter](https://img.shields.io/twitter/follow/AnonSecIta.svg?style=social&label=AnonSecIta)](https://twitter.com/AnonSecIta/)
-[![Follow on Twitter](https://img.shields.io/twitter/follow/ANOVNI1.svg?style=social&label=ANOVNI1)](https://twitter.com/ANOVNI1/)
 # DDoS Tool (L7 L4)
 
 - Programming Language - Python 3

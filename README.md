@@ -1,8 +1,5 @@
 <img width="1408" height="768" alt="logo" src="https://github.com/user-attachments/assets/16afbae1-77fc-4d2a-815d-2357cfe6c765" />
-# DDoS Tool (L7 L4)
-
-- Programming Language - Python 3
-- Proxy List Updated
+DDoS Tool (L7 L4)
 
 # Don't Attack websites without the owners consent.
 - ⚠️ The use of this tool to attack targets without prior mutual consent is illegal.

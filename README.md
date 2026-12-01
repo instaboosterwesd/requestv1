@@ -1,7 +1,8 @@
 <img width="1408" height="768" alt="logo" src="https://github.com/user-attachments/assets/16afbae1-77fc-4d2a-815d-2357cfe6c765" />
-VORTEX | DDoS Tool (L7 L4)
+# VORTEX | DDoS Tool (L7 L4)
 
-# DOS/DDOS attacks are the first officially recognized class of attacks and were first used in the mid-1970s.
+DOS/DDOS attacks are the first officially recognized class of attacks and were first used in the mid-1970s.
+
 ![DDoSAttack-3346572643](https://github.com/xPloits3c/AnonSecIta-DDoS/assets/153435050/43ea421a-fef1-4a21-ace5-e29652688979)
 
 # 💣 Layer7 L7

@@ -4,7 +4,7 @@ VORTEX | DDoS Tool (L7 L4)
 # DOS/DDOS attacks are the first officially recognized class of attacks and were first used in the mid-1970s.
 ![DDoSAttack-3346572643](https://github.com/xPloits3c/AnonSecIta-DDoS/assets/153435050/43ea421a-fef1-4a21-ace5-e29652688979)
 
-# 💣 Layer7 L7 DDoS (for Layer 7)
+# 💣 Layer7 L7
 - This type of attack directly targets applications.
 - The goal is not to "shut down" the network, but the service itself, flooding it with requests.
 - These tools target layer 7 of the OSI model, where Internet requests such as HTTP are established.

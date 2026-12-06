@@ -18,7 +18,7 @@ DOS/DDOS attacks are the first officially recognized class of attacks and were f
 - Further down the protocol stack, these tools use protocols such as UDP to send large volumes of traffic to a designated server, such as during a UDP flood event.
 - While often ineffective individually, these attacks typically take the form of DDoS attacks where the effect is enhanced by additional attacking machines.
 
-<img width="740" height="500" alt="image" src="https://github.com/user-attachments/assets/21cf76e3-6ff2-410c-a671-a8d48a41a6a2" />
+<img width="622" height="624" alt="image" src="https://github.com/user-attachments/assets/4ec62c47-92eb-402d-89e6-d5bfad93b9cd" />
 
 # How to use
 

@@ -4,7 +4,7 @@
 
 DOS/DDOS attacks are the first officially recognized class of attacks and were first used in the mid-1970s.
 
-![DDoSAttack-3346572643](https://github.com/xPloits3c/AnonSecIta-DDoS/assets/153435050/43ea421a-fef1-4a21-ace5-e29652688979)
+<img width="1584" height="1248" alt="image" src="https://github.com/user-attachments/assets/b8915a7a-6033-46a8-8817-bc672304454e" />
 
 # 💣 Layer7 L7
 - This type of attack directly targets applications.
@@ -18,7 +18,7 @@ DOS/DDOS attacks are the first officially recognized class of attacks and were f
 - Further down the protocol stack, these tools use protocols such as UDP to send large volumes of traffic to a designated server, such as during a UDP flood event.
 - While often ineffective individually, these attacks typically take the form of DDoS attacks where the effect is enhanced by additional attacking machines.
 
-<img width="622" height="1007" alt="vor_logo2" src="https://github.com/user-attachments/assets/76c15979-486b-4d02-a9ef-25c14d317576" />
+<img width="740" height="500" alt="image" src="https://github.com/user-attachments/assets/21cf76e3-6ff2-410c-a671-a8d48a41a6a2" />
 
 # How to use
 
@@ -27,6 +27,8 @@ DOS/DDOS attacks are the first officially recognized class of attacks and were f
 - python3 -m venv vortex_env
 - source vortex_env/bin/activate
 - python vortex.py
+
+<img width="740" height="500" alt="image" src="https://github.com/user-attachments/assets/7798d1fd-0bde-4e24-86d0-dbfc11b2b5fc" />
 
 > [!WARNING] 
 **VORTEX is provided for educational and authorized security-testing purposes only.**

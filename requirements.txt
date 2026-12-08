@@ -6,3 +6,5 @@ urllib3
 scapy
 fake-useragent
 rich
+flask
+gunicorn

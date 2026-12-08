@@ -1,0 +1,8 @@
+PySocks
+requests
+wget
+cloudscraper
+urllib3
+scapy
+fake-useragent
+rich
